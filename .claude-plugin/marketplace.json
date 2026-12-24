@@ -1,0 +1,13 @@
+{
+  "name": "ncaaa-accreditation",
+  "description": "أداة مساندة غير رسمية لمراجعة وثائق الاعتماد الأكاديمي البرامجي وفق معايير NCAAA.",
+  "owner": {
+    "name": "Meshal Alsahli"
+  },
+  "plugins": [
+    {
+      "name": "ncaaa-program-accreditation",
+      "source": "./"
+    }
+  ]
+}
