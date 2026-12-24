@@ -1,0 +1,14 @@
+{
+  "name": "ncaaa-program-accreditation",
+  "version": "1.0.0",
+  "description": "أداة مساندة غير رسمية لمراجعة وثائق الاعتماد الأكاديمي البرامجي وفق معايير NCAAA.",
+  "author": {
+    "name": "Meshal Alsahli"
+  },
+  "license": "CC-BY-NC-4.0",
+  "keywords": [
+    "ncaaa",
+    "accreditation",
+    "higher-education"
+  ]
+}
